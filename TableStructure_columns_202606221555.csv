@@ -1,0 +1,78 @@
+"table_name","column_name","data_type"
+account,account_id,integer
+account,login,text
+account,first_name,text
+account,last_name,text
+account,frequent_flyer_id,integer
+account,update_ts,timestamp with time zone
+aircraft,model,text
+aircraft,range,numeric
+aircraft,class,integer
+aircraft,velocity,numeric
+aircraft,code,text
+airport,airport_code,character
+airport,airport_name,text
+airport,city,text
+airport,airport_tz,text
+airport,continent,text
+airport,iso_country,text
+airport,iso_region,text
+airport,intnl,boolean
+airport,update_ts,timestamp with time zone
+boarding_pass,pass_id,integer
+boarding_pass,passenger_id,bigint
+boarding_pass,booking_leg_id,bigint
+boarding_pass,seat,text
+boarding_pass,boarding_time,timestamp with time zone
+boarding_pass,precheck,boolean
+boarding_pass,update_ts,timestamp with time zone
+booking,booking_id,bigint
+booking,booking_ref,text
+booking,booking_name,text
+booking,account_id,integer
+booking,email,text
+booking,phone,text
+booking,update_ts,timestamp with time zone
+booking,price,numeric
+booking_leg,booking_leg_id,integer
+booking_leg,booking_id,integer
+booking_leg,flight_id,integer
+booking_leg,leg_num,integer
+booking_leg,is_returning,boolean
+booking_leg,update_ts,timestamp with time zone
+flight,flight_id,integer
+flight,flight_no,text
+flight,scheduled_departure,timestamp with time zone
+flight,scheduled_arrival,timestamp with time zone
+flight,departure_airport,character
+flight,arrival_airport,character
+flight,status,text
+flight,aircraft_code,character
+flight,actual_departure,timestamp with time zone
+flight,actual_arrival,timestamp with time zone
+flight,update_ts,timestamp with time zone
+frequent_flyer,frequent_flyer_id,integer
+frequent_flyer,first_name,text
+frequent_flyer,last_name,text
+frequent_flyer,title,text
+frequent_flyer,card_num,text
+frequent_flyer,level,integer
+frequent_flyer,award_points,integer
+frequent_flyer,email,text
+frequent_flyer,phone,text
+frequent_flyer,update_ts,timestamp with time zone
+passenger,passenger_id,integer
+passenger,booking_id,integer
+passenger,booking_ref,text
+passenger,passenger_no,integer
+passenger,first_name,text
+passenger,last_name,text
+passenger,account_id,integer
+passenger,update_ts,timestamp with time zone
+passenger,age,integer
+phone,phone_id,integer
+phone,account_id,integer
+phone,phone,text
+phone,phone_type,text
+phone,primary_phone,boolean
+phone,update_ts,timestamp with time zone
